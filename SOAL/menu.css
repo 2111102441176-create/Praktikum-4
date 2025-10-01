@@ -1,0 +1,87 @@
+/* Latar belakang halaman */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #e3f2fd, #bbdefb); /* gradasi biru muda */
+}
+
+/* area wrapper */
+#wrapper {
+    width: 900px; 
+    margin: 50px auto;
+    padding: 20px;
+    background: #ffffff;       /* putih bersih */
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2); /* bayangan halus */
+}
+
+/* reset style ul */
+#menu ul {
+    font-family: Arial, Verdana;
+    font-size: 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* menu utama horizontal */
+#menu ul li {
+    display: block;
+    position: relative;
+    float: left;
+}
+
+/* sembunyikan submenu */
+#menu li ul {
+    display: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* style link menu utama */
+#menu ul li a {
+    display: block;
+    text-decoration: none;
+    color: #fff;
+    padding: 12px 25px;
+    background: #0066cc;   /* biru */
+    white-space: nowrap;
+    transition: 0.3s;
+    border-right: 1px solid #004c99;
+}
+
+/* hover menu utama */
+#menu ul li a:hover {
+    background: #0099ff;   /* biru muda */
+    color: #000;
+}
+
+/* tampilkan submenu saat hover */
+#menu li:hover ul {
+    display: block;
+    position: absolute;
+    background: #f2f2f2;  /* background submenu abu terang */
+    border: 1px solid #ccc;
+    min-width: 200px;
+    z-index: 1000;
+}
+
+/* submenu item */
+#menu li:hover li {
+    float: none;
+    font-size: 13px;
+}
+
+/* link submenu */
+#menu li:hover ul li a {
+    background: #f2f2f2;
+    color: #333;
+    padding: 10px 20px;
+}
+
+/* hover submenu */
+#menu li:hover ul li a:hover {
+    background: #ff9933;   /* oranye saat hover */
+    color: #fff;
+}
